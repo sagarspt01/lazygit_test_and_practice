@@ -2,8 +2,12 @@ def greet():
     print("Hello Boy")
 
 
-def add(a, b):
+def add(a: int, b: int) -> int:
     return a + b
+
+
+def sayhelllo(*args):
+    print("hello")
 
 
 print("a:{:10}".format(100))
@@ -33,3 +37,6 @@ print("d:{:010}".format(102))
 greet()
 
 add(12, 34)
+l1 = [i for i in range(9) if i % 2 == 0]
+print(l1)
+sayhelllo(l1)

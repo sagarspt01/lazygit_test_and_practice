@@ -1,22 +1,9 @@
-import random
+def fibonacci(num):
+    if num <= 1:
+        return 1
+    return fibonacci(num - 1) + fibonacci(num - 2)
 
 
-def guessgame():
-    num = random.randint(1, 100)
-    attempts = 0
-
-    while True:
-        guess = int(input("ENter number"))
-        attempts += 1
-        if guess > num:
-            print("Too Large")
-        elif guess < num:
-            print("Too small")
-        elif guess == num:
-            print("COrrect ans")
-            return attempts
-
-
-result = guessgame()
-print(result)
-print("This is from main branch")
+val = 10
+for i in range(val):
+    print(fibonacci(i), end=" ")

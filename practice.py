@@ -1,9 +1,3 @@
-def fibonacci(num):
-    if num <= 1:
-        return 1
-    return fibonacci(num - 1) + fibonacci(num - 2)
+result = list(filter(lambda x: x % 7 == 0, range(1, 51)))
 
-
-val = 10
-for i in range(val):
-    print(fibonacci(i), end=" ")
+print(result)
